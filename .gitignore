@@ -1,0 +1,23 @@
+﻿# build artifacts
+*.class
+*.log
+/bin/
+/out/
+/target/
+/build/
+
+# IDE/project files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OneDrive artifacts
+*.tmp
+~$*
